@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cristie - Сигнала нет | Буклет к игре</title>
+    <meta name="description" content="Буклет к игре Cristie «Сигнала нет»: о чем она, как поиграть и экскурсия по всем комнатам со скриншотами и видео.">
+    <meta name="keywords" content="Cristie, Сигнала нет, игра, буклет, cristie_music, Cristie Baltika Play Квин">
+    <meta name="author" content="Cristie">
+    <meta property="og:title" content="Cristie - Сигнала нет. Буклет к игре">
+    <meta property="og:description" content="Буклет к игре Cristie «Сигнала нет»: о чем она, как поиграть и экскурсия по всем комнатам со скриншотами и видео.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://cristie-music.github.io/artist4.png">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://cristie-music.github.io/nosignal.html" />
+    <link rel="alternate" hreflang="ru" href="https://cristie-music.github.io/nosignal.html" />
+    <link rel="alternate" hreflang="en" href="https://cristie-music.github.io/nosignal_en.html" />
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            background-image: url('game-screens/Screenshot%202026-10-23%20161844.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            line-height: 1.6;
+            color: #333;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .content {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 60px 50px;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        .artist-image {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 30px auto;
+            display: block;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease;
+        }        
+        
+        .artist-image:hover {
+            transform: scale(1.02);
+        }	        
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            border-bottom: 3px solid #333;
+            padding-bottom: 30px;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+        
+        .header h2 {
+            font-size: 1.3em;
+            color: #7f8c8d;
+            font-weight: normal;
+            font-style: italic;
+        }
+        
+        .toc {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            border-left: 5px solid #3498db;
+        }
+        
+        .toc h3 {
+            font-size: 1.5em;
+            margin-bottom: 20px;
+            color: #2c3e50;
+            text-align: center;
+        }
+        
+        .toc ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .toc li {
+            margin-bottom: 8px;
+        }
+        
+        .toc a {
+            color: #3498db;
+            text-decoration: none;
+            font-size: 1.1em;
+            display: block;
+            padding: 5px 10px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+        
+        .toc a:hover {
+            background-color: rgba(52, 152, 219, 0.1);
+            text-decoration: underline;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+            scroll-margin-top: 20px;
+        }
+        
+        .section-title {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #ecf0f1;
+        }
+        
+        .section-content {
+            text-align: left;
+            font-size: 1.1em;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        
+        .section-content p {
+            margin-bottom: 15px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .language-switcher {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 8px 15px;
+            border-radius: 20px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .language-switcher a {
+            color: #3498db;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .language-switcher a:hover {
+            text-decoration: underline;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 30px;
+            color: #3498db;
+            text-decoration: none;
+            font-size: 1.1em;
+            padding: 10px 20px;
+            border: 2px solid #3498db;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+        }
+
+        .back-link:hover {
+            background-color: #3498db;
+            color: white;
+        }
+
+        .play-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .play-links a {
+            flex: 1 1 240px;
+            text-align: center;
+            padding: 15px 20px;
+            border-radius: 10px;
+            background: #2c3e50;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .play-links a:hover {
+            background: #3498db;
+        }
+
+        .play-links small {
+            display: block;
+            font-weight: normal;
+            opacity: 0.85;
+        }
+
+        .section-content p a {
+            color: #2176ae;
+        }
+
+        .media {
+            margin: 25px 0;
+        }
+
+        .media img,
+        .media video {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            background: #000;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .media.cover {
+            max-width: 420px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .media figcaption {
+            margin-top: 10px;
+            text-align: center;
+            font-size: 0.85em;
+            font-style: italic;
+            color: #5f6b6d;
+        }
+
+        @media (max-width: 768px) {
+            .content {
+                padding: 30px 15px;
+            }
+
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .section-content {
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="language-switcher">
+        <a href="nosignal_en.html" title="English version">
+            <span class="flag">🇬🇧</span> EN
+        </a>
+    </div>
+
+    <div class="container">
+        <div class="content">
+            <a href="index.html" class="back-link">← Назад на главную</a>
+
+            <div class="header">
+                <h1>Сигнала нет</h1>
+                <img src="artist4.png" alt="Cristie" class="artist-image">
+                <h2>Буклет к игре</h2>
+            </div>
+
+            <div class="toc">
+                <h3>Содержание</h3>
+                <ul>
+                    <li><a href="#hello">Привет!</a></li>
+                    <li><a href="#about">О чем эта игра</a></li>
+                    <li><a href="#bridge">Мост</a></li>
+                    <li><a href="#theatre">Театральный зал</a></li>
+                    <li><a href="#library">Большая галерея</a></li>
+                    <li><a href="#street">Улица и пляж</a></li>
+                    <li><a href="#corridor">Коридор и Пеннивайз</a></li>
+                    <li><a href="#twinpeaks">Комната Твин Пикс</a></li>
+                    <li><a href="#coffin">Гроб и резервуар</a></li>
+                    <li><a href="#tracks">Галерея треков</a></li>
+                    <li><a href="#plush">Плюшевый АД</a></li>
+                    <li><a href="#win95">Windows 95 и Cristie AI</a></li>
+                    <li><a href="#room">Зеркало, Алиса и слоник</a></li>
+                    <li><a href="#crisis">Кризис</a></li>
+                    <li><a href="#final">Метро и финал</a></li>
+                </ul>
+            </div>
+
+            <div class="section" id="hello">
+                <div class="section-title">Привет!</div>
+                <div class="section-content">
+                    <p>Перед тем как мы начнем наше путешествие, ниже как поиграть онлайн в браузере или как скачать и установить локально:</p>
+                    <div class="play-links">
+                        <a href="https://cristie-music.github.io/nosignal/">Играть онлайн<small>в браузере</small></a>
+                        <a href="https://github.com/cristie-music/nosignal/releases/tag/v1.0">Скачать<small>скачай / распакуй / запусти файл start</small></a>
+                    </div>
+                    <p>Если играешь онлайн - идеально подойдет Firefox, он работает быстрее чем Chrome, в нем игра точно работает быстро.</p>
+                    <p>Для полного погружения, перед началом игры советую глянуть клипы Сигнала нет и Twins <a href="clips.html">тут</a> или <a href="https://www.youtube.com/@Cristie_music/videos">на YouTube</a>.</p>
+                </div>
+            </div>
+
+            <div class="section" id="about">
+                <div class="section-title">О чем эта игра</div>
+                <div class="section-content">
+                    <p>Спасибо что нашел время глянуть мою игру, давай расскажу о чем она и зачем я ее начала делать?</p>
+                    <p>У меня всегда была идея сделать место-локацию, по клипу Сигнала нет, вообще этот релиз зацепил меня.</p>
+                    <p>И в один день, спустя несколько попыток, у меня получилась первая комната, очень кривая. Это дало надежду что я смогу ее сделать..</p>
+                    <p>Я отрисовала план помещений и комната за комнатой начала их делать. Когда я сделала основной каркас, и стало возможно по нему ходить, я поняла что просто ходить скучно и это пустой мир. Я поняла что хочу вложить себя, а не просто показать локацию клипа.</p>
+                    <p>Так и появилась идея игры. Я расширила изначальную идею, и сделала саму игру одной большой отсылкой. В ней концепция сна во сне, игры в игре, в потоке мыслей.</p>
+                    <p>О чем она в итоге? Эта игра про мой личный кризис внутри, кризис понимания, кризис осознавания своих сторон и граней и попытка показать вам что я внутри, включая мои боли и страхи и надежду.</p>
+                    <p>Давай мы начнем с небольшой экскурсии по игре? Я тебе все покажу и расскажу и проведу тебя по ней?</p>
+                </div>
+            </div>
+
+            <div class="section" id="bridge">
+                <div class="section-title">Мост</div>
+                <div class="section-content">
+                    <p>Начало игры - момент на мосту. Это начало и конец одновременно.</p>
+                    <p>Мысли о том, а к чему я все это делаю? Может это тупик? Я запуталась.</p>
+                    <p>Прыжок в воду, начало игры.. Но был ли прыжок? Мы попробуем разобраться..</p>
+                </div>
+            </div>
+
+            <div class="section" id="theatre">
+                <div class="section-title">Театральный зал</div>
+                <div class="section-content">
+                    <p>Мы оказываемся в моей голове, в моем микромире.</p>
+                    <p>Начальная локация это театральный зал, начинает играть трек Сигнала нет..</p>
+                    <p>С чего же начнем? Посмотри на сцену, ты увидишь как я мерцаю и растворяюсь..</p>
+                    <p>Посмотри направо, там написано почему меня зовут Cristie, каждая буква что-то значит..</p>
+                    <p>Еще правее первый экран на стене, там я разлетаюсь в листья - это буквально что со мной происходит..</p>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-10-23%20160037.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-10-23%20160037.png" alt="Сцена и театральный зал" width="1880" height="875" loading="lazy"></a>
+                        <figcaption>Сцена и театральный зал</figcaption>
+                    </figure>
+                    <p>Теперь надо выбрать, куда пойдем, если хочешь сразу погрузиться в мою голову, повернись еще правее, не иди в коридор, рано, поверни в галерею, там много всего, давай посмотрим?</p>
+                </div>
+            </div>
+
+            <div class="section" id="library">
+                <div class="section-title">Большая галерея</div>
+                <div class="section-content">
+                    <p>Галерея, она полна картин, а еще тут игровой автомат, в него можно поиграть, там игра В АД и без меня. Давай начнем с картин, каждая что-то значит, подойди и почитай, с каждым предметом в игре можно взаимодействовать..</p>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-10-23%20160601.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-10-23%20160601.png" alt="Одна из картин в галерее" width="1879" height="889" loading="lazy"></a>
+                        <figcaption>Одна из картин в галерее</figcaption>
+                    </figure>
+                    <p>Идем дальше, теперь виниловый проигрыватель, можешь включить и послушать мой поток мыслей, ну или побежали дальше!</p>
+                    <p>Там кстати, рядом валяется моя гитара! Но не будем отвлекаться, у нас есть музыкальный автомат! Можем послушать музыку! На выбор у тебя три трека, разные, как и я.</p>
+                    <p>Позади, две стойки с моими комиксами, можешь остановиться почитать, надеюсь тебе понравится. О, а еще тут есть портал, это важно, но не сейчас, глянем?</p>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-10-23%20160128.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-10-23%20160128.png" alt="Мои комиксы можно читать прямо в игре" width="1134" height="694" loading="lazy"></a>
+                        <figcaption>Мои комиксы можно читать прямо в игре</figcaption>
+                    </figure>
+                    <p>За стойкой комиксов лежит катана, это не просто катана - это игра в игре - возьми ее и поиграй, попробуй победить всех демонов, кстати в этой игре новый трек.</p>
+                    <figure class="media">
+                        <video controls playsinline preload="none" poster="game-screens/posters/house-shash-shash.jpg" src="game-screens/house-shash-shash.mp4" width="1920" height="1080" aria-label="Игра в игре: катана и демоны"></video>
+                        <figcaption>Игра в игре: катана и демоны</figcaption>
+                    </figure>
+                    <p>Поиграл? Давай теперь посмотрим дальше, а дальше у нас потоки мыслей, если ты готов, то можешь осматривать записки на столе, стихи, мой дневник, читать мысли в сундуках, книги в шкафах, это личное. Кстати, запомни заметку про слоника, это важно!</p>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-10-23%20161347.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-10-23%20161347.png" alt="Записка из сундука" width="906" height="838" loading="lazy"></a>
+                        <figcaption>Записка из сундука</figcaption>
+                    </figure>
+                    <p>А кстати, забыла про главное! Это восстанавливает мои воспоминания, как только мы достаточно их восстановим, произойдет что-то, скоро узнаешь..</p>
+                    <p>На стене висит одно из моих альтер эго, монстр всегда рядом и застрял вместе со мной..</p>
+                    <p>Теперь дойди до конца комнаты, к шкафу, там еще два предмета, один из них терменвокс - попробуй включи! Классный, да? Это кстати трек Насти Полик! Послушай ее!</p>
+                    <p>В другом углу стоит преобразователь голоса - он наглядно показывает как я меняю себя, про это я когда-то писала, но вот как это выглядит на слух, я меняю свой голос, это отсылка к RVC.</p>
+                </div>
+            </div>
+
+            <div class="section" id="street">
+                <div class="section-title">Улица и пляж</div>
+                <div class="section-content">
+                    <p>Ну что ж, пойдем дальше? Давай сперва выйдем в коридор и пойдем прямо, выйдем на улицу, нам нужен воздух..</p>
+                    <p>В коридоре надпись из клипа, выходим..</p>
+                    <p>Видишь мост? Давай подойдем?</p>
+                    <p>Мост в клипе, не просто мост, это реальное место, по которому когда-то я ходила каждый день, депрессивное место..</p>
+                    <p>Пошли на пляж, идем к машине с мигалками! Можешь посмотреть на мое тело и тут тоже отсылка, угадал?</p>
+                    <p>Теперь посмотри прямо, красная стена из клипа, рядом с ней машина, глянем? В реальности эта дорога рядом с этим мостом и там тоже припаркованы машины, но в жизни оно не такое красивое как в воображении. Вернемся в дом? Холодно..</p>
+                </div>
+            </div>
+
+            <div class="section" id="corridor">
+                <div class="section-title">Коридор и Пеннивайз</div>
+                <div class="section-content">
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-10-23%20161720.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-10-23%20161720.png" alt="Коридор" width="1028" height="778" loading="lazy"></a>
+                        <figcaption>Коридор</figcaption>
+                    </figure>
+                    <p>В коридоре поверни направо, можешь посмотреть сломанный терминал из клипа, рядом стоит мой сломанный двойник, а за ним Пеннивайз. Он добрый, не тронет, не бойся.</p>
+                    <p>Первый поворот налево, комната с проектором из клипа, там же пианино, можешь послушать на нем трек, ты поймешь как он связан с Сигнала нет..</p>
+                    <p>Не бойся, подойди к Пеннивайзу, это еще одна моя грань, но не страшная как может показаться.</p>
+                </div>
+            </div>
+
+            <div class="section" id="twinpeaks">
+                <div class="section-title">Комната Твин Пикс</div>
+                <div class="section-content">
+                    <p>Теперь повернем направо от Пеннивайза и зайдем в комнату Твин Пикс, подойди к дивану и прочитай письмо на столе..</p>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-10-23%20161844.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-10-23%20161844.png" alt="Комната Твин Пикс" width="1872" height="833" loading="lazy"></a>
+                        <figcaption>Комната Твин Пикс</figcaption>
+                    </figure>
+                    <p>Поверни направо, видишь комнату с телевизорами, глянем?</p>
+                    <p>На полу лежу я, помнишь в клипе эту сцену? Вот она. А еще, нажми на телевизор!</p>
+                    <figure class="media">
+                        <video controls playsinline preload="none" poster="game-screens/posters/V1.jpg" src="game-screens/V1.mp4" width="1540" height="888" aria-label="Комната с телевизорами"></video>
+                        <figcaption>Комната с телевизорами</figcaption>
+                    </figure>
+                    <p>Теперь вернемся к дивану и давай прямо перед ним зайдем в танцевальную комнату! Потанцуем? Зайди в круг и мы начнем танец..</p>
+                    <p>Вернись к дивану и поверни налево, это шахматная комната, как в клипе, если повернуть налево и обойти шахматы, ты попадешь в комнату с FM волной и найдешь там меня и Tiamat.</p>
+                    <p>Еще один экран на стене..</p>
+                    <figure class="media">
+                        <video controls playsinline preload="none" poster="game-screens/posters/V3.jpg" src="game-screens/V3.mp4" width="1470" height="840" aria-label="Экран на стене"></video>
+                        <figcaption>Экран на стене</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="section" id="coffin">
+                <div class="section-title">Гроб и резервуар</div>
+                <div class="section-content">
+                    <p>Давай вернемся в коридор к Пеннивайзу и пойдем смотреть дальше.. Сразу за Пеннивайзом поверни налево..</p>
+                    <p>Зайди в комнату с гробом, нажми на него.. Как думаешь, я реально прыгнула? Тогда это подходящее место? Послушаешь? Это со стороны B альбома В АД и без меня..</p>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-10-23%20162337.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-10-23%20162337.png" alt="Комната с гробом" width="1881" height="838" loading="lazy"></a>
+                        <figcaption>Комната с гробом</figcaption>
+                    </figure>
+                    <p>Развернись и зайди в комнату напротив.. Включи резервуар..</p>
+                    <p>Я ужасно боюсь замкнутое пространство и утонуть, и кажется только что именно это и произошло.. Давай выйдем из комнаты?</p>
+                    <p>Идем дальше, не пройди мимо зеркала, глянь в него!</p>
+                    <p>Ой, отражения нет.. Почему? У тени есть отражение? А у Вампира?</p>
+                </div>
+            </div>
+
+            <div class="section" id="tracks">
+                <div class="section-title">Галерея треков</div>
+                <div class="section-content">
+                    <p>Теперь зайди в галерею. Это не просто портреты, это треки и их обложки, нажми на них, послушай и прочитай про каждый, это тоже важно..</p>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-10-23%20162047.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-10-23%20162047.png" alt="Галерея треков и обложек" width="1887" height="838" loading="lazy"></a>
+                        <figcaption>Галерея треков и обложек</figcaption>
+                    </figure>
+                    <p>Почти досмотрел картины? Слышишь звук? Посмотри на стену, там проектор, один из моих любимых каверов и клипов.</p>
+                    <figure class="media">
+                        <video controls playsinline preload="none" poster="game-screens/posters/V2.jpg" src="game-screens/V2.mp4" width="1592" height="842" aria-label="Проектор в галерее"></video>
+                        <figcaption>Проектор в галерее</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="section" id="plush">
+                <div class="section-title">Плюшевый АД</div>
+                <div class="section-content">
+                    <p>Теперь давай поднимем настроение? Вернись в начальный коридор, там есть одна комната, моя... Идем!</p>
+                    <p>А, кстати, там еще есть лестница в конце, можешь потом глянуть!</p>
+                    <p>Ну что ж, комната Плюшевый АД, начнем! Сперва осмотри плакаты!</p>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-10-23%20161512.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-10-23%20161512.png" alt="Плакаты в комнате Плюшевый АД" width="1893" height="884" loading="lazy"></a>
+                        <figcaption>Плакаты в комнате Плюшевый АД</figcaption>
+                    </figure>
+                    <p>Теперь посмотри телевизор! Пощелкай каналы (там есть отсылки) и поиграй в денди!</p>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-10-23%20161639.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-10-23%20161639.png" alt="Телевизор и денди" width="985" height="811" loading="lazy"></a>
+                        <figcaption>Телевизор и денди</figcaption>
+                    </figure>
+                    <figure class="media">
+                        <video controls playsinline preload="none" poster="game-screens/posters/ABOUT-in-game.jpg" src="game-screens/ABOUT-in-game.mp4" width="1902" height="910" aria-label="Каналы на телевизоре"></video>
+                        <figcaption>Каналы на телевизоре</figcaption>
+                    </figure>
+                    <p>Кстати, тут спрятаны две игры в игре - игра ДОМ - это та же локация где мы сейчас, но в мире NES, и игра Ледяное Сердце, это 2D игра по игре с катаной, узнал?</p>
+                    <p>Теперь подойди к тумбочке, там спрятаны плеер и записка, на плеере один из OST к этой игре.</p>
+                    <figure class="media">
+                        <video controls playsinline preload="none" poster="game-screens/posters/ost.jpg" src="game-screens/ost.mp4" width="1920" height="1080" aria-label="OST к игре, проект в FL Studio"></video>
+                        <figcaption>OST к игре, проект в FL Studio</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="section" id="win95">
+                <div class="section-title">Windows 95 и Cristie AI</div>
+                <div class="section-content">
+                    <p>Включил музыку? Не беспокойся.. Дослушай и идем к компьютеру!</p>
+                    <p>Да! Это реальный комп с Windows 95 и реальными играми и моими файлами! Тут тебе и пасьянс и сапер и робокоп, и пара кастомных игр пасхалок. Наслаждайся как в детстве, поиграй, почитай..</p>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-12-24%201545133333.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-12-24%201545133333.png" alt="Pennywise: поле кошмаров" width="841" height="692" loading="lazy"></a>
+                        <figcaption>Pennywise: поле кошмаров</figcaption>
+                    </figure>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-12-24%20154610444.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-12-24%20154610444.png" alt="Caramel - QA Tester" width="829" height="686" loading="lazy"></a>
+                        <figcaption>Caramel - QA Tester</figcaption>
+                    </figure>
+                    <p>В компьютере кстати есть несколько отсылок, кто знает, тот поймет..</p>
+                    <p>На нем же, можешь запустить мини ИИ Cristie AI - это реальная мини LLM обученная на моих стихах, текстах песен, постах и дневнике, она туповатая, но прикольная, как я короче.</p>
+                    <figure class="media">
+                        <video controls playsinline preload="none" poster="game-screens/posters/house-shash-win95.jpg" src="game-screens/house-shash-win95.mp4" width="1920" height="1080" aria-label="Разговор с Cristie AI"></video>
+                        <figcaption>Разговор с Cristie AI</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="section" id="room">
+                <div class="section-title">Зеркало, Алиса и слоник</div>
+                <div class="section-content">
+                    <p>Подойдем к зеркалу? Глянем? Или лучше не смотреть..</p>
+                    <p>Теперь колонка! Это Алиса! С ней можно и нужно поболтать, нажми на нее! Там кстати еще один трек, ты поймешь почему тут моя проекция.. Если что музыку можно выключить!</p>
+                    <p>Теперь доосмотри комнату и если ты все посмотрел в других комнатах, кое-что произойдет.. Проверь тумбочку, кстати.</p>
+                    <p>На кровати ноутбук с реальной DAW, можешь понабивать треки и скачать!</p>
+                    <figure class="media">
+                        <video controls playsinline preload="none" poster="game-screens/posters/house-daw.jpg" src="game-screens/house-daw.mp4" width="1920" height="1080" aria-label="Ноутбук с DAW и другие предметы в доме"></video>
+                        <figcaption>Ноутбук с DAW и другие предметы в доме</figcaption>
+                    </figure>
+                    <p>Посмотри на слоника, это важно! И на мишку тоже!</p>
+                    <figure class="media cover">
+                        <a href="game-screens/elephant-cover.png" target="_blank" rel="noopener"><img src="game-screens/elephant-cover.png" alt="Слоник" width="768" height="768" loading="lazy"></a>
+                        <figcaption>Слоник</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="section" id="crisis">
+                <div class="section-title">Кризис</div>
+                <div class="section-content">
+                    <p>Бу! Испугался? Не бойся, это кризис, никто тебя не тронет, просто воспоминания бьют больно.</p>
+                    <p>Комната изменилась, ты тоже.. Даже компьютер изменился, глянь, что там? Но не бойся. Первым делом берем плеер, там теперь новый трек, это еще один OST к игре, послушаем? Дослушал?</p>
+                    <figure class="media cover">
+                        <a href="game-screens/ghoul-cover.png" target="_blank" rel="noopener"><img src="game-screens/ghoul-cover.png" alt="Обложка Ghoul" width="768" height="768" loading="lazy"></a>
+                        <figcaption>Обложка Ghoul</figcaption>
+                    </figure>
+                    <figure class="media">
+                        <video controls playsinline preload="none" poster="game-screens/posters/ghoul-fl.jpg" src="game-screens/ghoul-fl.mp4" width="1920" height="1036" aria-label="Ghoul, проект в FL Studio"></video>
+                        <figcaption>Ghoul, проект в FL Studio</figcaption>
+                    </figure>
+                    <p>Теперь Алиса, подойди к ней и включи.. Там еще один OST к игре..</p>
+                    <p>Осторожно, манекены..</p>
+                    <p>Когда досмотришь комнату, вернись в галерею с проектором, там где были треки.. Картины перекосило? Как мой разум.. Проектор на стене, что он показывает?</p>
+                    <p>Немного страшно, давай уйдем отсюда, идем в другую галерею, ту, большую..</p>
+                    <p>Кажется галерея разрушена, как и ты.. Как и я.. Осмотрись, видишь портал, кажется я готова..</p>
+                </div>
+            </div>
+
+            <div class="section" id="final">
+                <div class="section-title">Метро и финал</div>
+                <div class="section-content">
+                    <p>Ну вот мы и в метро, помнишь? Беги в поезд!</p>
+                    <p>Ну вот и все! Проснулись получается? Или это был сон?</p>
+                    <p>Ну это все лирика, почитай финальные титры..</p>
+                    <p>Спасибо что нашел время на мою игру..</p>
+                    <p>Правда.</p>
+                </div>
+            </div>
+
+            <div class="play-links">
+                <a href="https://cristie-music.github.io/nosignal/">Играть онлайн</a>
+                <a href="https://github.com/cristie-music/nosignal/releases/tag/v1.0">Скачать</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Одновременно играет только одно видео
+        document.querySelectorAll('video').forEach(function(video, i, all) {
+            video.addEventListener('play', function() {
+                all.forEach(function(other) {
+                    if (other !== video) other.pause();
+                });
+            });
+        });
+    </script>
+</body>
+</html>

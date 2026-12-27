@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cristie - No Signal | Game Booklet</title>
+    <meta name="description" content="The booklet for the Cristie game No Signal: what it is about, how to play it, and a tour of every room with screenshots and videos.">
+    <meta name="keywords" content="Cristie, No Signal, game, booklet, cristie_music, Cristie Baltika Play Queen">
+    <meta name="author" content="Cristie">
+    <meta property="og:title" content="Cristie - No Signal. Game Booklet">
+    <meta property="og:description" content="The booklet for the Cristie game No Signal: what it is about, how to play it, and a tour of every room with screenshots and videos.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://cristie-music.github.io/artist4.png">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://cristie-music.github.io/nosignal_en.html" />
+    <link rel="alternate" hreflang="ru" href="https://cristie-music.github.io/nosignal.html" />
+    <link rel="alternate" hreflang="en" href="https://cristie-music.github.io/nosignal_en.html" />
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            background-image: url('game-screens/Screenshot%202026-10-23%20161844.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            line-height: 1.6;
+            color: #333;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .content {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 60px 50px;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        .artist-image {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 30px auto;
+            display: block;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease;
+        }        
+        
+        .artist-image:hover {
+            transform: scale(1.02);
+        }	        
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            border-bottom: 3px solid #333;
+            padding-bottom: 30px;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+        
+        .header h2 {
+            font-size: 1.3em;
+            color: #7f8c8d;
+            font-weight: normal;
+            font-style: italic;
+        }
+        
+        .toc {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            border-left: 5px solid #3498db;
+        }
+        
+        .toc h3 {
+            font-size: 1.5em;
+            margin-bottom: 20px;
+            color: #2c3e50;
+            text-align: center;
+        }
+        
+        .toc ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .toc li {
+            margin-bottom: 8px;
+        }
+        
+        .toc a {
+            color: #3498db;
+            text-decoration: none;
+            font-size: 1.1em;
+            display: block;
+            padding: 5px 10px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+        
+        .toc a:hover {
+            background-color: rgba(52, 152, 219, 0.1);
+            text-decoration: underline;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+            scroll-margin-top: 20px;
+        }
+        
+        .section-title {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #ecf0f1;
+        }
+        
+        .section-content {
+            text-align: left;
+            font-size: 1.1em;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        
+        .section-content p {
+            margin-bottom: 15px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .language-switcher {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 8px 15px;
+            border-radius: 20px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .language-switcher a {
+            color: #3498db;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .language-switcher a:hover {
+            text-decoration: underline;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 30px;
+            color: #3498db;
+            text-decoration: none;
+            font-size: 1.1em;
+            padding: 10px 20px;
+            border: 2px solid #3498db;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+        }
+
+        .back-link:hover {
+            background-color: #3498db;
+            color: white;
+        }
+
+        .play-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .play-links a {
+            flex: 1 1 240px;
+            text-align: center;
+            padding: 15px 20px;
+            border-radius: 10px;
+            background: #2c3e50;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .play-links a:hover {
+            background: #3498db;
+        }
+
+        .play-links small {
+            display: block;
+            font-weight: normal;
+            opacity: 0.85;
+        }
+
+        .section-content p a {
+            color: #2176ae;
+        }
+
+        .media {
+            margin: 25px 0;
+        }
+
+        .media img,
+        .media video {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            background: #000;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .media.cover {
+            max-width: 420px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .media figcaption {
+            margin-top: 10px;
+            text-align: center;
+            font-size: 0.85em;
+            font-style: italic;
+            color: #5f6b6d;
+        }
+
+        @media (max-width: 768px) {
+            .content {
+                padding: 30px 15px;
+            }
+
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .section-content {
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="language-switcher">
+        <a href="nosignal.html" title="Russian version">
+            <span class="flag">🇷🇺</span> RU
+        </a>
+    </div>
+
+    <div class="container">
+        <div class="content">
+            <a href="en_main.html" class="back-link">← Back to Home</a>
+
+            <div class="header">
+                <h1>No Signal</h1>
+                <img src="artist4.png" alt="Cristie" class="artist-image">
+                <h2>Game Booklet</h2>
+            </div>
+
+            <div class="toc">
+                <h3>Contents</h3>
+                <ul>
+                    <li><a href="#hello">Hi!</a></li>
+                    <li><a href="#about">What this game is about</a></li>
+                    <li><a href="#bridge">The bridge</a></li>
+                    <li><a href="#theatre">The theatre hall</a></li>
+                    <li><a href="#library">The big gallery</a></li>
+                    <li><a href="#street">The street and the beach</a></li>
+                    <li><a href="#corridor">The corridor and Pennywise</a></li>
+                    <li><a href="#twinpeaks">The Twin Peaks room</a></li>
+                    <li><a href="#coffin">The coffin and the tank</a></li>
+                    <li><a href="#tracks">The gallery of tracks</a></li>
+                    <li><a href="#plush">Plush HELL</a></li>
+                    <li><a href="#win95">Windows 95 and Cristie AI</a></li>
+                    <li><a href="#room">The mirror, Alice and the little elephant</a></li>
+                    <li><a href="#crisis">The crisis</a></li>
+                    <li><a href="#final">The metro and the finale</a></li>
+                </ul>
+            </div>
+
+            <div class="section" id="hello">
+                <div class="section-title">Hi!</div>
+                <div class="section-content">
+                    <p>Before we begin our journey, here is how to play online in your browser, or how to download and install the game locally:</p>
+                    <div class="play-links">
+                        <a href="https://cristie-music.github.io/nosignal/">Play online<small>in your browser</small></a>
+                        <a href="https://github.com/cristie-music/nosignal/releases/tag/v1.0">Download<small>download / unzip / run the start file</small></a>
+                    </div>
+                    <p>If you play online, Firefox is the ideal choice: it runs faster than Chrome, and the game definitely runs fast in it.</p>
+                    <p>For full immersion, before you start the game I recommend watching the music videos for No Signal and Twins <a href="clips-en.html">here</a> or <a href="https://www.youtube.com/@Cristie_music/videos">on YouTube</a>.</p>
+                </div>
+            </div>
+
+            <div class="section" id="about">
+                <div class="section-title">What this game is about</div>
+                <div class="section-content">
+                    <p>Thank you for finding the time to look at my game. Let me tell you what it is about and why I started making it.</p>
+                    <p>I always had the idea of making a place, a location, based on the No Signal music video. That release really got under my skin.</p>
+                    <p>And one day, after several attempts, I got my first room, a very crooked one. It gave me hope that I could actually do it..</p>
+                    <p>I drew a plan of the premises and started making them, room by room. When I had finished the main framework and it became possible to walk around it, I realised that just walking is boring and that this is an empty world. I realised that I want to put myself into it, not just show the location from the video.</p>
+                    <p>That is how the idea of the game appeared. I expanded the original idea and made the game itself one big reference. It has the concept of a dream within a dream, a game within a game, in a stream of thoughts.</p>
+                    <p>So what is it about in the end? This game is about my personal crisis inside, a crisis of understanding, a crisis of becoming aware of my own sides and facets, and an attempt to show you what I am inside, including my pains and fears and hope.</p>
+                    <p>Shall we start with a little tour of the game? I will show you everything, tell you everything and walk you through it.</p>
+                </div>
+            </div>
+
+            <div class="section" id="bridge">
+                <div class="section-title">The bridge</div>
+                <div class="section-content">
+                    <p>The start of the game is the moment on the bridge. It is the beginning and the end at the same time.</p>
+                    <p>Thoughts about why I am doing all this. Maybe it is a dead end? I am confused.</p>
+                    <p>A jump into the water, the game begins.. But was there a jump? We will try to figure it out..</p>
+                </div>
+            </div>
+
+            <div class="section" id="theatre">
+                <div class="section-title">The theatre hall</div>
+                <div class="section-content">
+                    <p>We find ourselves in my head, in my microworld.</p>
+                    <p>The starting location is a theatre hall, and the track No Signal begins to play..</p>
+                    <p>So where do we begin? Look at the stage, you will see me flicker and dissolve..</p>
+                    <p>Look to the right, it says there why my name is Cristie, every letter means something..</p>
+                    <p>Further to the right is the first screen on the wall, where I scatter into leaves - this is literally what is happening to me..</p>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-10-23%20160037.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-10-23%20160037.png" alt="The stage and the theatre hall" width="1880" height="875" loading="lazy"></a>
+                        <figcaption>The stage and the theatre hall</figcaption>
+                    </figure>
+                    <p>Now we have to choose where to go. If you want to dive straight into my head, turn even further to the right. Don't go into the corridor, it's too early, turn into the gallery, there is a lot in there, shall we look?</p>
+                </div>
+            </div>
+
+            <div class="section" id="library">
+                <div class="section-title">The big gallery</div>
+                <div class="section-content">
+                    <p>The gallery is full of paintings, and there is also an arcade machine here that you can play, with the game To HELL and Without Me on it. Let's start with the paintings, each one means something, come closer and read. You can interact with every object in the game..</p>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-10-23%20160601.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-10-23%20160601.png" alt="One of the paintings in the gallery" width="1879" height="889" loading="lazy"></a>
+                        <figcaption>One of the paintings in the gallery</figcaption>
+                    </figure>
+                    <p>Moving on, now the vinyl record player, you can turn it on and listen to my stream of thoughts, or we just run on!</p>
+                    <p>By the way, my guitar is lying around right there! But let's not get distracted, we have a jukebox! We can listen to some music! You have three tracks to choose from, all different, just like me.</p>
+                    <p>Behind you are two racks with my comics, you can stop and read them, I hope you like them. Oh, and there is also a portal here, it is important, but not now. Shall we take a look?</p>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-10-23%20160128.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-10-23%20160128.png" alt="You can read my comics right in the game" width="1134" height="694" loading="lazy"></a>
+                        <figcaption>You can read my comics right in the game</figcaption>
+                    </figure>
+                    <p>Behind the comics rack lies a katana. It is not just a katana, it is a game within a game. Take it and play, try to defeat all the demons. By the way, there is a new track in this game.</p>
+                    <figure class="media">
+                        <video controls playsinline preload="none" poster="game-screens/posters/house-shash-shash.jpg" src="game-screens/house-shash-shash.mp4" width="1920" height="1080" aria-label="A game within a game: the katana and the demons"></video>
+                        <figcaption>A game within a game: the katana and the demons</figcaption>
+                    </figure>
+                    <p>Done playing? Now let's look further, and further on we have streams of thoughts. If you are ready, you can look through the notes on the table, the poems, my diary, read the thoughts in the chests and the books in the bookcases. This is personal. By the way, remember the note about the little elephant, it is important!</p>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-10-23%20161347.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-10-23%20161347.png" alt="A note from a chest" width="906" height="838" loading="lazy"></a>
+                        <figcaption>A note from a chest</figcaption>
+                    </figure>
+                    <p>Oh, and I forgot about the main thing! All this restores my memories, and as soon as we restore enough of them, something will happen, you will soon find out..</p>
+                    <p>On the wall hangs one of my alter egos, the monster is always near and is stuck here together with me..</p>
+                    <p>Now walk to the end of the room, to the bookcase, there are two more objects there. One of them is a theremin - try turning it on! Cool, right? This is actually a track by Nastya Polik! Give her a listen!</p>
+                    <p>In the other corner stands a voice changer. It clearly shows how I change myself. I once wrote about this, but this is what it sounds like: I change my voice. It is a reference to RVC.</p>
+                </div>
+            </div>
+
+            <div class="section" id="street">
+                <div class="section-title">The street and the beach</div>
+                <div class="section-content">
+                    <p>Well, shall we go on? First let's step out into the corridor and go straight, out to the street, we need some air..</p>
+                    <p>In the corridor there is the inscription from the video. We go out..</p>
+                    <p>Do you see the bridge? Shall we come closer?</p>
+                    <p>The bridge in the video is not just a bridge, it is a real place that I once walked across every day, a depressing place..</p>
+                    <p>Let's go to the beach, to the car with the flashing lights! You can look at my body, and there is a reference here too, did you guess it?</p>
+                    <p>Now look straight ahead, the red wall from the video, with a car next to it, shall we look? In reality this road is next to that bridge, and there are cars parked there too, but in life it is not as beautiful as in the imagination. Shall we go back into the house? It's cold..</p>
+                </div>
+            </div>
+
+            <div class="section" id="corridor">
+                <div class="section-title">The corridor and Pennywise</div>
+                <div class="section-content">
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-10-23%20161720.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-10-23%20161720.png" alt="The corridor" width="1028" height="778" loading="lazy"></a>
+                        <figcaption>The corridor</figcaption>
+                    </figure>
+                    <p>In the corridor turn right, you can look at the broken terminal from the video. Next to it stands my broken double, and behind it, Pennywise. He is kind, he won't touch you, don't be afraid.</p>
+                    <p>The first turn on the left is the room with the projector from the video. There is a piano there too, you can listen to a track on it, and you will understand how it is connected with No Signal..</p>
+                    <p>Don't be afraid, come up to Pennywise, this is one more facet of me, but not as scary as it may seem.</p>
+                </div>
+            </div>
+
+            <div class="section" id="twinpeaks">
+                <div class="section-title">The Twin Peaks room</div>
+                <div class="section-content">
+                    <p>Now let's turn right from Pennywise and enter the Twin Peaks room. Go to the sofa and read the letter on the table..</p>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-10-23%20161844.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-10-23%20161844.png" alt="The Twin Peaks room" width="1872" height="833" loading="lazy"></a>
+                        <figcaption>The Twin Peaks room</figcaption>
+                    </figure>
+                    <p>Turn right, do you see the room with the TVs? Shall we look?</p>
+                    <p>That's me lying on the floor, do you remember this scene in the video? Here it is. And also, click on the TV!</p>
+                    <figure class="media">
+                        <video controls playsinline preload="none" poster="game-screens/posters/V1.jpg" src="game-screens/V1.mp4" width="1540" height="888" aria-label="The room with the TVs"></video>
+                        <figcaption>The room with the TVs</figcaption>
+                    </figure>
+                    <p>Now let's go back to the sofa and enter the dance room straight in front of it! Shall we dance? Step into the circle and we will begin the dance..</p>
+                    <p>Go back to the sofa and turn left, this is the chess room, like in the video. If you turn left and go around the chess, you will get to the room with the FM wave and find me and Tiamat there.</p>
+                    <p>One more screen on the wall..</p>
+                    <figure class="media">
+                        <video controls playsinline preload="none" poster="game-screens/posters/V3.jpg" src="game-screens/V3.mp4" width="1470" height="840" aria-label="The screen on the wall"></video>
+                        <figcaption>The screen on the wall</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="section" id="coffin">
+                <div class="section-title">The coffin and the tank</div>
+                <div class="section-content">
+                    <p>Shall we go back to the corridor, to Pennywise, and look further.. Right after Pennywise turn left..</p>
+                    <p>Enter the room with the coffin, click on it.. What do you think, did I really jump? Then is this the right place? Will you listen? This is from the B side of the album To HELL and Without Me..</p>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-10-23%20162337.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-10-23%20162337.png" alt="The room with the coffin" width="1881" height="838" loading="lazy"></a>
+                        <figcaption>The room with the coffin</figcaption>
+                    </figure>
+                    <p>Turn around and enter the room opposite.. Turn on the tank..</p>
+                    <p>I am terribly afraid of confined spaces and of drowning, and it seems that this is exactly what has just happened.. Shall we leave the room?</p>
+                    <p>Moving on, don't walk past the mirror, look into it!</p>
+                    <p>Oh, there is no reflection.. Why? Does a shadow have a reflection? And a Vampire?</p>
+                </div>
+            </div>
+
+            <div class="section" id="tracks">
+                <div class="section-title">The gallery of tracks</div>
+                <div class="section-content">
+                    <p>Now enter the gallery. These are not just portraits, these are tracks and their covers. Click on them, listen and read about each one, this is important too..</p>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-10-23%20162047.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-10-23%20162047.png" alt="The gallery of tracks and covers" width="1887" height="838" loading="lazy"></a>
+                        <figcaption>The gallery of tracks and covers</figcaption>
+                    </figure>
+                    <p>Almost done with the paintings? Do you hear a sound? Look at the wall, there is a projector there, with one of my favourite covers and music videos.</p>
+                    <figure class="media">
+                        <video controls playsinline preload="none" poster="game-screens/posters/V2.jpg" src="game-screens/V2.mp4" width="1592" height="842" aria-label="The projector in the gallery"></video>
+                        <figcaption>The projector in the gallery</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="section" id="plush">
+                <div class="section-title">Plush HELL</div>
+                <div class="section-content">
+                    <p>Now shall we lift the mood? Go back to the first corridor, there is one room there, mine... Let's go!</p>
+                    <p>Oh, by the way, there is also a staircase at the end, you can take a look later!</p>
+                    <p>Well then, the Plush HELL room, let's begin! First look at the posters!</p>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-10-23%20161512.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-10-23%20161512.png" alt="Posters in the Plush HELL room" width="1893" height="884" loading="lazy"></a>
+                        <figcaption>Posters in the Plush HELL room</figcaption>
+                    </figure>
+                    <p>Now look at the TV! Flip through the channels (there are references there) and play the Dendy!</p>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-10-23%20161639.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-10-23%20161639.png" alt="The TV and the Dendy" width="985" height="811" loading="lazy"></a>
+                        <figcaption>The TV and the Dendy</figcaption>
+                    </figure>
+                    <figure class="media">
+                        <video controls playsinline preload="none" poster="game-screens/posters/ABOUT-in-game.jpg" src="game-screens/ABOUT-in-game.mp4" width="1902" height="910" aria-label="Channels on the TV"></video>
+                        <figcaption>Channels on the TV</figcaption>
+                    </figure>
+                    <p>By the way, two games within the game are hidden here: the game HOUSE, which is the same location where we are now, but in the NES world, and the game Ice Heart, a 2D game based on the katana game, did you recognise it?</p>
+                    <p>Now go to the bedside table, a music player and a note are hidden there. On the player is one of the OSTs for this game.</p>
+                    <figure class="media">
+                        <video controls playsinline preload="none" poster="game-screens/posters/ost.jpg" src="game-screens/ost.mp4" width="1920" height="1080" aria-label="Game OST, FL Studio project"></video>
+                        <figcaption>Game OST, FL Studio project</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="section" id="win95">
+                <div class="section-title">Windows 95 and Cristie AI</div>
+                <div class="section-content">
+                    <p>Did you turn on the music? Don't worry.. Listen to the end and let's go to the computer!</p>
+                    <p>Yes! This is a real computer with Windows 95, real games and my files! Here you have Solitaire, and Minesweeper, and RoboCop, and a couple of custom Easter egg games. Enjoy it like in childhood, play, read..</p>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-12-24%201545133333.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-12-24%201545133333.png" alt="Pennywise: Field of Nightmares" width="841" height="692" loading="lazy"></a>
+                        <figcaption>Pennywise: Field of Nightmares</figcaption>
+                    </figure>
+                    <figure class="media">
+                        <a href="game-screens/Screenshot%202026-12-24%20154610444.png" target="_blank" rel="noopener"><img src="game-screens/Screenshot%202026-12-24%20154610444.png" alt="Caramel - QA Tester" width="829" height="686" loading="lazy"></a>
+                        <figcaption>Caramel - QA Tester</figcaption>
+                    </figure>
+                    <p>By the way, there are several references in the computer, those who know will understand..</p>
+                    <p>On it you can also launch the mini AI, Cristie AI. It is a real mini LLM trained on my poems, lyrics, posts and diary. It is a bit dumb but fun, just like me, basically.</p>
+                    <figure class="media">
+                        <video controls playsinline preload="none" poster="game-screens/posters/house-shash-win95.jpg" src="game-screens/house-shash-win95.mp4" width="1920" height="1080" aria-label="A conversation with Cristie AI"></video>
+                        <figcaption>A conversation with Cristie AI</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="section" id="room">
+                <div class="section-title">The mirror, Alice and the little elephant</div>
+                <div class="section-content">
+                    <p>Shall we go up to the mirror? Take a look? Or better not to look..</p>
+                    <p>Now the speaker! This is Alice! You can and should chat with her, click on her! By the way, there is one more track there, and you will understand why my projection is here.. If anything, you can turn the music off!</p>
+                    <p>Now finish looking around the room, and if you have seen everything in the other rooms, something will happen.. Check the bedside table, by the way.</p>
+                    <p>On the bed is a laptop with a real DAW, you can put together some tracks and download them!</p>
+                    <figure class="media">
+                        <video controls playsinline preload="none" poster="game-screens/posters/house-daw.jpg" src="game-screens/house-daw.mp4" width="1920" height="1080" aria-label="The laptop with a DAW and other objects in the house"></video>
+                        <figcaption>The laptop with a DAW and other objects in the house</figcaption>
+                    </figure>
+                    <p>Look at the little elephant, it is important! And at the teddy bear too!</p>
+                    <figure class="media cover">
+                        <a href="game-screens/elephant-cover.png" target="_blank" rel="noopener"><img src="game-screens/elephant-cover.png" alt="The little elephant" width="768" height="768" loading="lazy"></a>
+                        <figcaption>The little elephant</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="section" id="crisis">
+                <div class="section-title">The crisis</div>
+                <div class="section-content">
+                    <p>Boo! Scared? Don't be afraid, this is a crisis, nobody will touch you, it's just that memories hit hard.</p>
+                    <p>The room has changed, and so have you.. Even the computer has changed, look, what is there? But don't be afraid. First of all we take the player, there is a new track on it now, one more OST for the game, shall we listen? Finished listening?</p>
+                    <figure class="media cover">
+                        <a href="game-screens/ghoul-cover.png" target="_blank" rel="noopener"><img src="game-screens/ghoul-cover.png" alt="Ghoul cover art" width="768" height="768" loading="lazy"></a>
+                        <figcaption>Ghoul cover art</figcaption>
+                    </figure>
+                    <figure class="media">
+                        <video controls playsinline preload="none" poster="game-screens/posters/ghoul-fl.jpg" src="game-screens/ghoul-fl.mp4" width="1920" height="1036" aria-label="Ghoul, FL Studio project"></video>
+                        <figcaption>Ghoul, FL Studio project</figcaption>
+                    </figure>
+                    <p>Now Alice, go up to her and turn her on.. There is one more OST for the game there..</p>
+                    <p>Careful, mannequins..</p>
+                    <p>When you have finished looking around the room, go back to the gallery with the projector, where the tracks were.. Are the paintings crooked? Like my mind.. The projector on the wall, what is it showing?</p>
+                    <p>It's a little scary, let's leave this place and go to the other gallery, the big one..</p>
+                    <p>It seems the gallery is destroyed, like you.. Like me.. Look around, do you see the portal? I think I am ready..</p>
+                </div>
+            </div>
+
+            <div class="section" id="final">
+                <div class="section-title">The metro and the finale</div>
+                <div class="section-content">
+                    <p>Well, here we are in the metro, remember? Run to the train!</p>
+                    <p>Well, that's it! So we woke up? Or was it a dream?</p>
+                    <p>Well, these are all just musings, read the final credits..</p>
+                    <p>Thank you for finding the time for my game..</p>
+                    <p>Truly.</p>
+                </div>
+            </div>
+
+            <div class="play-links">
+                <a href="https://cristie-music.github.io/nosignal/">Play online</a>
+                <a href="https://github.com/cristie-music/nosignal/releases/tag/v1.0">Download</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Only one video plays at a time
+        document.querySelectorAll('video').forEach(function(video, i, all) {
+            video.addEventListener('play', function() {
+                all.forEach(function(other) {
+                    if (other !== video) other.pause();
+                });
+            });
+        });
+    </script>
+</body>
+</html>
